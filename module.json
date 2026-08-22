@@ -3,13 +3,17 @@
   "title": "NPC Name & Portrait Creator",
   "description": "Mass-produce actor duplicates from a template using a local image folder or an existing Foundry/CDN directory path.",
   "version": "1.2.2",
+  "url": "https://github.com/JinxRunes/NPC---Names-Portraits-Creator",
+  "manifest": "https://github.com/JinxRunes/NPC---Names-Portraits-Creator/releases/download/v1.2.2/module.json",
+  "download": "https://github.com/JinxRunes/NPC---Names-Portraits-Creator/releases/download/v1.2.2/npc-name-portrait-creator.zip",
   "compatibility": {
     "minimum": "14",
     "verified": "14.366"
   },
   "authors": [
     {
-      "name": "Jinx"
+      "name": "JinxRunes",
+      "url": "https://github.com/JinxRunes"
     }
   ],
   "esmodules": [
@@ -24,11 +28,5 @@
       "name": "English",
       "path": "languages/en.json"
     }
-  ],
-  "flags": {
-    "hotReload": {
-      "extensions": [".css", ".mjs", ".json", ".hbs"],
-      "paths": ["scripts", "styles", "languages", "templates"]
-    }
-  }
+  ]
 }

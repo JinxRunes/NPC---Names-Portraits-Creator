@@ -1,6 +1,8 @@
 # NPC Name & Portrait Creator
 
-Foundry VTT module creating new actors from a collection of named images of NPC actors from one template. You point it at a folder of portraits (local upload or something already on the server / CDN), it names each actor from the filename, and clones the template with that art on the sheet and token.
+Foundry VTT module for spinning up a pile of NPC actors from one template. You point it at a folder of portraits (local upload or something already on the server / CDN), it names each actor from the filename, and clones the template with that art on the sheet and token.
+
+Works on Foundry **v14** (verified against 14.366).
 
 ## Demo
 
@@ -26,6 +28,7 @@ Drop the module folder into `Data/modules/` as `npc-name-portrait-creator`, or i
 
 - Image types: png, jpg, jpeg, gif, webp, avif, bmp, svg. Everything else in the folder is ignored.
 - Clones keep the template's folder, gear, and the rest of the sheet -- only name and art are swapped.
+- Module id: `npc-name-portrait-creator`
 
 ## License
 
